@@ -1,1 +1,183 @@
-<h1>hello</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bloom Flower Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff8f5;
+    }
+
+    header {
+      background: #ff6f91;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #ff9671;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 40px;
+      background: #ffc75f;
+      color: #333;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+    }
+
+    .price {
+      color: #ff6f91;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background: #ff6f91;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff3e6c;
+    }
+
+    footer {
+      background: #ff9671;
+      text-align: center;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bloom Flower Store 🌸</h1>
+  <p>Fresh flowers for every occasion</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Shop</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Welcome to Our Flower Shop</h2>
+  <p>Beautiful flowers delivered to your doorstep</p>
+</section>
+
+<section class="container">
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?rose" alt="Rose">
+    <h3>Rose</h3>
+    <p class="price">$10</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?lily" alt="Lily">
+    <h3>Lily</h3>
+    <p class="price">$12</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?tulip" alt="Tulip">
+    <h3>Tulip</h3>
+    <p class="price">$9</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?sunflower" alt="Sunflower">
+    <h3>Sunflower</h3>
+    <p class="price">$8</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?orchid" alt="Orchid">
+    <h3>Orchid</h3>
+    <p class="price">$15</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?daisy" alt="Daisy">
+    <h3>Daisy</h3>
+    <p class="price">$7</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?lotus" alt="Lotus">
+    <h3>Lotus</h3>
+    <p class="price">$11</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://source.unsplash.com/300x200/?lavender" alt="Lavender">
+    <h3>Lavender</h3>
+    <p class="price">$13</p>
+    <button>Add to Cart</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Bloom Flower Store | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
